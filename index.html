@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b10">
+  <title>Static Tag</title>
+  <meta name="description" content="Official Static Tag community website. Get the game, explore the arcade, and read the rules.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">S</span><span>STATIC <b>TAG</b></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#arcade">Arcade</a>
+      <a href="#rules">Rules</a>
+      <a href="#community">Community</a>
+      <a class="nav-download" href="https://www.meta.com/en-gb/experiences/static-taggering/1507891622398178/" target="_blank" rel="noopener noreferrer">Download ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> THE OFFICIAL STATIC TAG WEBSITE</div>
+        <h1>WELCOME TO<br><span>STATIC TAG.</span></h1>
+        <p class="hero-description">Jump in, find your friends, and get tagging. Your next VR session starts here.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://www.meta.com/en-gb/experiences/static-taggering/1507891622398178/" target="_blank" rel="noopener noreferrer">Download on Meta <span>↗</span></a>
+          <a class="button button-secondary" href="#community">Join the community</a>
+        </div>
+        <div class="platform-note"><span>◈</span> MADE FOR META QUEST</div>
+      </div>
+      <div class="hero-art" aria-label="Static Tag decorative artwork">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="hero-core"><span>STATIC</span><strong>TAG</strong><i>✦</i></div>
+        <div class="float-chip chip-top">READY TO PLAY</div>
+        <div class="float-chip chip-bottom"><span class="live-dot"></span> FIND YOUR NEXT GAME</div>
+      </div>
+      <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="info-strip">
+      <div><span class="strip-label">YOUR NEXT SESSION</span><strong>STARTS HERE.</strong></div>
+      <p>Explore the site, check the rules, and get the game.</p>
+      <a href="https://www.meta.com/en-gb/experiences/static-taggering/1507891622398178/" target="_blank" rel="noopener noreferrer">GET STATIC TAG ↗</a>
+    </section>
+
+    <section class="section content-section" id="arcade">
+      <div class="section-heading">
+        <div><div class="eyebrow">TAKE A BREAK</div><h2>THE <span>ARCADE.</span></h2></div>
+        <p>Need a break? The arcade is the place to chill between games.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card arcade-card">
+          <div class="card-icon">▦</div><div class="card-tag">COMING SOON</div>
+          <h3>MINI GAMES</h3><p>Small games, high scores, and friendly competition.</p>
+          <span class="card-foot">ARCADE // 001</span>
+        </article>
+        <article class="feature-card rules-card">
+          <div class="card-icon">◎</div><div class="card-tag">PLAY FAIR</div>
+          <h3>KNOW THE RULES</h3><p>Read the community rules before jumping into a session.</p>
+          <a class="text-link" href="#rules">VIEW RULES ↗</a>
+        </article>
+        <article class="feature-card community-card">
+          <div class="card-icon">⌁</div><div class="card-tag">MEET THE COMMUNITY</div>
+          <h3>PLAY TOGETHER</h3><p>Connect with the Static Tag community and keep up with news.</p>
+          <a class="text-link" href="#community">COMMUNITY INFO ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="rules-section" id="rules">
+      <div class="section content-section">
+        <div class="section-heading">
+          <div><div class="eyebrow">KEEP IT RESPECTFUL</div><h2>SIMPLE RULES.<br><span>BETTER GAMES.</span></h2></div>
+          <p>A good community starts with everyone doing their part. Follow the rules and help keep Static Tag fun.</p>
+        </div>
+        <div class="rules-grid">
+          <article class="rule-item"><span>01</span><div><h3>RESPECT EVERYONE</h3><p>Treat other players and staff with respect.</p></div></article>
+          <article class="rule-item"><span>02</span><div><h3>NO HARASSMENT</h3><p>Do not bully, threaten, or target other players.</p></div></article>
+          <article class="rule-item"><span>03</span><div><h3>PLAY FAIR</h3><p>Do not use cheats, exploits, or unfair advantages.</p></div></article>
+          <article class="rule-item"><span>04</span><div><h3>LISTEN TO STAFF</h3><p>Follow reasonable instructions from the moderation team.</p></div></article>
+        </div>
+        <p class="rules-note">These are starter rules. Replace them with your complete official rules before publishing.</p>
+      </div>
+    </section>
+
+    <section class="section community-section" id="community">
+      <div class="community-panel">
+        <div class="eyebrow">STAY CONNECTED</div>
+        <h2>SEE YOU<br><span>IN-GAME.</span></h2>
+        <p>Ready to play? Get Static Tag from the Meta store.</p>
+        <a class="button button-primary" href="https://www.meta.com/en-gb/experiences/static-taggering/1507891622398178/" target="_blank" rel="noopener noreferrer">GET STATIC TAG <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#home"><span class="brand-mark">S</span><span>STATIC <b>TAG</b></span></a>
+    <span>© <span id="year"></span> STATIC TAG. ALL RIGHTS RESERVED.</span>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
